@@ -311,22 +311,4 @@ Check out the [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 ---
 
-## 📝 License
-
-This project is private and proprietary.
-
----
-
-## 🤝 Contributing
-
-This is a personal project. If you have suggestions or find bugs, please open an issue.
-
----
-
-## 📧 Contact
-
-For questions or support, please reach out to the project maintainer.
-
----
-
-**Built with ❤️ using Next.js and Google Generative AI**
+**Built with using Next.js and Google Generative AI**

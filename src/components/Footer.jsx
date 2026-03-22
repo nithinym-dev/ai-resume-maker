@@ -5,7 +5,7 @@ const Footer = () => {
     <footer className="bg-white text-center py-4 mt-10 rounded-t-2xl shadow-md">
       <p className="text-sm text-gray-600">
         © {new Date().getFullYear()} Made by{" "}
-        <span className="font-semibold text-gradient">Tripti Shakya</span>.
+        <span className="font-semibold text-gradient">Nithin Y M</span>.
         All rights reserved.
       </p>
     </footer>

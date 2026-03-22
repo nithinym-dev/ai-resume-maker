@@ -1,0 +1,133 @@
+{
+  "id": "37ac03bc-4ff3-49f0-88b8-09a0fec3e08d",
+  "companyName": " Pearson",
+  "jobTitle": "Apprentice, Software Engineer ",
+  "jobDescription": "During the apprenticeship period, you will be exposed to:\r\n \r\n\r\nCore Finance Technology platforms, including ERP and non‑ERP finance applications\r\n\r\n\r\nHow technology demand is shaped and prioritized in partnership with Finance stakeholders\r\n\r\n\r\nBasics of enterprise architecture, integrations, and data flows across finance systems\r\n\r\n\r\nEngineering best practices such as code quality, documentation, testing, and release processes\r\n\r\n\r\nOperational aspects of running business‑critical systems, including incident analysis and root‑cause identification\r\n\r\n\r\nModernization initiatives, including simplification, automation, and adoption of cloud‑ready and API‑driven solutions\r\n\r\n\r\nEarly exposure to innovation and AI use cases within finance technology, where applicable\r\n\r\n\r\nKey Responsibilities\r\n\r\n\r\n \r\nWith appropriate guidance and mentoring, you will:\r\n \r\n\r\nSupport development, configuration, or analysis tasks across Finance Technology platforms\r\n\r\n\r\nAssist in documenting system behaviour, processes, and technical designs\r\n\r\n\r\nParticipate in testing, validation, and release activities for finance applications\r\n\r\n\r\nHelp analyse defects or operational issues and support root‑cause investigations\r\n\r\n\r\nCollaborate with engineers, functional analysts, and product partners across ERP and non‑ERP tracks\r\n\r\n\r\nFollow defined engineering, security, and compliance standards used within Finance Technology\r\n\r\n\r\nContribute ideas and learn how improvements and innovations move from experimentation to production\r\n\r\n\r\nDesirable Skills and Attributes\r\n\r\n\r\n \r\nRequired / Core Skills:\r\n \r\n\r\nStrong interest in enterprise systems, business applications, or finance technology\r\n\r\n\r\nBasic understanding of software development concepts, databases, or system integrations\r\n\r\n\r\nWillingness to learn, ask questions, and work in a structured enterprise environment\r\n\r\n\r\nNice to Have (Not Mandatory):\r\n \r\n\r\nExposure to or working knowledge of ERP systems, finance applications, or business process automation\r\n\r\n\r\nFamiliarity with SQL, APIs, cloud platforms, or scripting languages\r\n\r\n\r\nInterest in data, analytics, or AI‑enabled solutions\r\n\r\n\r\nEligibility Criteria\r\n\r\n\r\n \r\n\r\nBachelor’s degree in Computer Science, Information Technology, Engineering, or a related field\r\n\r\n\r\nRecent graduates or candidates with less than one year of experience are encouraged to apply.\r\n\r\n\r\nMust meet requirements under the Apprenticeship Act, 1961 and be registered on the NATS portal.\r\n\r\n\r\nMust be legally eligible to work in India.",
+  "resumeUrl": "/uploads/37ac03bc-4ff3-49f0-88b8-09a0fec3e08d.pdf",
+  "userId": "9a64a453-b3b3-4bef-b660-789371467ae0",
+  "analysisResult": {
+    "overallScore": 70,
+    "ATS": {
+      "score": 85,
+      "tips": [
+        {
+          "type": "improve",
+          "tip": "Tailor to Finance Tech Context"
+        },
+        {
+          "type": "good",
+          "tip": "Keyword Richness"
+        },
+        {
+          "type": "improve",
+          "tip": "Emphasize Engineering Practices"
+        },
+        {
+          "type": "improve",
+          "tip": "Connect Soft Skills to JD"
+        }
+      ]
+    },
+    "toneAndStyle": {
+      "score": 80,
+      "tips": [
+        {
+          "type": "good",
+          "tip": "Professional and Direct",
+          "explanation": "The resume maintains a professional tone, using clear and direct language in descriptions, making it easy to understand your contributions and skills."
+        },
+        {
+          "type": "good",
+          "tip": "Action-Oriented Language",
+          "explanation": "You consistently use strong action verbs (e.g., 'Built,' 'Implemented,' 'Designed,' 'Developed,' 'Contributed') to describe your responsibilities and achievements in projects and internships."
+        },
+        {
+          "type": "improve",
+          "tip": "Quantify Achievements (Even Small Ones)",
+          "explanation": "While apprentice roles have fewer quantifiable metrics, try to add numbers or scale where possible (e.g., 'managed multi-role authentication for X number of user types,' 'integrated payment gateway processing Y types of transactions')."
+        },
+        {
+          "type": "improve",
+          "tip": "Consistency in Tense",
+          "explanation": "Ensure consistency in verb tenses, especially regarding your internship. If it's upcoming, clearly state it; if completed, use past tense universally for activities, as the current mix can be confusing."
+        }
+      ]
+    },
+    "content": {
+      "score": 75,
+      "tips": [
+        {
+          "type": "improve",
+          "tip": "Clarify Internship Dates",
+          "explanation": "The 'June-2025 - September-2025' dates for your internship are in the future, yet the description uses past tense ('Worked as,' 'Contributed'). This is a critical inconsistency that needs immediate correction. Clearly state if it's an upcoming/planned internship or adjust dates if it was a past experience."
+        },
+        {
+          "type": "good",
+          "tip": "Relevant Project Showcase",
+          "explanation": "Your projects ('Hostel & PG Booking System' and 'AI Resume Maker') are highly relevant, demonstrating full-stack development, database interaction, API integration, and even AI, aligning well with the job description's core and desirable skills."
+        },
+        {
+          "type": "improve",
+          "tip": "Elaborate on 'Interest'",
+          "explanation": "The JD asks for 'Strong interest in enterprise systems, business applications, or finance technology.' While your projects show technical prowess, explicitly mention *why* you're interested in applying these skills in a finance technology context, perhaps in the summary or a brief cover letter."
+        },
+        {
+          "type": "improve",
+          "tip": "Streamline Certifications",
+          "explanation": "The bullet points under 'CERTIFICATIONS' largely reiterate skills already listed in 'SKILLS SUMMARY' or demonstrated in 'PROJECTS.' Consider condensing this section to only highlight unique aspects or focus on the certification title and issuer, assuming the skills are apparent elsewhere."
+        }
+      ]
+    },
+    "structure": {
+      "score": 80,
+      "tips": [
+        {
+          "type": "good",
+          "tip": "Clear Section Headings",
+          "explanation": "The resume uses distinct and easy-to-read section headings (PROFILE SUMMARY, EDUCATION, SKILLS SUMMARY, INTERNSHIP, PROJECTS, CERTIFICATIONS), which helps in navigation and readability."
+        },
+        {
+          "type": "good",
+          "tip": "Effective Use of Bullet Points",
+          "explanation": "Information within each section (especially Internship, Projects, and Certifications) is presented using bullet points, making it concise and scannable."
+        },
+        {
+          "type": "improve",
+          "tip": "Consistency in Formatting",
+          "explanation": "Ensure consistent formatting for dates, technologies lists, and bullet point styles across all sections. For example, some technology lists use commas, others use bullet points, which could be standardized."
+        },
+        {
+          "type": "improve",
+          "tip": "Page Break Optimization",
+          "explanation": "The resume currently spans two pages. While acceptable for a more experienced candidate, for an apprentice with limited experience, try to condense it to a single page if possible by streamlining redundant information (e.g., in certifications) or reducing white space slightly, without sacrificing readability."
+        }
+      ]
+    },
+    "skills": {
+      "score": 90,
+      "tips": [
+        {
+          "type": "good",
+          "tip": "Strong Core Tech Alignment",
+          "explanation": "Your 'SKILLS SUMMARY' and project technologies align exceptionally well with the 'Required / Core Skills' (software development concepts, databases, system integrations, SQL, APIs) and 'Nice to Have' skills (Python, SQL, APIs, cloud platforms implied, data, analytics, AI) mentioned in the job description."
+        },
+        {
+          "type": "good",
+          "tip": "Demonstrated Practical Application",
+          "explanation": "Beyond just listing skills, your projects clearly demonstrate the practical application of full-stack development, database management (MySQL, PostgreSQL), API integration (Razorpay API, Google Generative AI), and data analysis (Pandas, NumPy)."
+        },
+        {
+          "type": "improve",
+          "tip": "Explicitly Mention Cloud Platforms",
+          "explanation": "While Next.js with Prisma/PostgreSQL can imply cloud deployment, explicitly listing familiarity with 'cloud platforms' (e.g., AWS, Azure, GCP if applicable) would directly match a 'Nice to Have' skill in the JD."
+        },
+        {
+          "type": "improve",
+          "tip": "Reiterate Soft Skills for Enterprise",
+          "explanation": "You list 'Problem Solving' and 'Analytical Thinking.' Consider adding or emphasizing 'Willingness to learn, ask questions, and work in a structured enterprise environment' (directly from JD) if you have an opportunity in your summary or cover letter, to show direct alignment with the required attributes."
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-03-22T07:18:59.327Z"
+}
